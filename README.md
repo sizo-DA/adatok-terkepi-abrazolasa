@@ -21,8 +21,8 @@ A teljes adatfeldolgozási folyamat reprodukálható bemutatása Python, pandas 
 adatok-terkepi-abrazolasa/
 ├── data/
 │   ├── raw/              # Anonimizált bemeneti adat
-│   ├── reference/        # Települési koordináta-adatbázis
-│   └── processed/        # Feldolgozott táblák
+│   ├── reference/        # A mintában szereplő települések koordinátái
+│   └── processed/        # A notebookok által előállított táblák
 ├── notebooks/            # A teljes elemzési folyamat
 ├── docs/                 # Adatszótár és módszertan
 ├── README.md
@@ -38,6 +38,11 @@ adatok-terkepi-abrazolasa/
 | 03 | `03_data_integration.ipynb` | Koordináták hozzárendelése |
 | 04 | `04_exploratory_analysis.ipynb` | Feltáró elemzés és összesítés |
 | 05 | `05_geospatial_visualization.ipynb` | Interaktív buboréktérkép |
+
+## Adatállományok
+- A `data/raw/` mappában található anonimizált nevezői minta 32 rekordot tartalmaz.
+- A `data/reference/telepulesek_koordinatai.csv` a mintában előforduló 24 egyedi település koordinátáit tartalmazza. Ez a reprodukálhatóság érdekében összeállított, célzott referencia-kivonat.
+- A `data/processed/` mappában lévő táblákat a notebookok futtatás közben hozzák létre; ezeket nem szükséges előre feltölteni.
 
 ## Fő eredmény
 Az interaktív buboréktérkép az 05-ös Jupyter notebookban jelenik meg. A notebook nem készít külön HTML-fájlt. A buborékok mérete a településenkénti résztvevői létszámot szemlélteti.
@@ -55,4 +60,4 @@ A notebookokat a repository gyökeréből indított JupyterLab/Jupyter Notebook 
 A `data/raw/` könyvtár kizárólag az anonimizált nevezői mintát tartalmazza. A fiktív utca- és házszámadatok nem valódi címek, geokódolásra nem használhatók. A térkép csak települési szintű, összesített adatokat mutat.
 
 ## Korlátok
-A települési koordináták referencia-koordináták, nem egyedi címek helyei. Az eredmény a bemeneti mintában szereplő rekordok megoszlását mutatja, nem tekinthető reprezentatív országos statisztikának.
+A referencia-koordináták települési szintű koordináták, nem egyedi címek helyei. Az eredmény a bemeneti mintában szereplő rekordok megoszlását mutatja, nem tekinthető reprezentatív országos statisztikának.
