@@ -7,7 +7,7 @@ A településnév kinyerése reguláris kifejezéssel történik az anonimizált
 A szöveges mezők elejéről és végéről eltávolítjuk a szóközöket. A kinyert településnevet összevetjük a bemeneti táblában külön tárolt településnévvel. A résztvevői rekordokat nem deduplikáljuk automatikusan.
 
 ## 3. Adatintegráció
-A településneveket kisbetűsített, szóközöktől megtisztított illesztési kulccsal kapcsoljuk a referencia-adatbázishoz. A kapcsolás bal oldali illesztés (`left join`), hogy minden résztvevői rekord megmaradjon.
+A településneveket kisbetűsített, szóközöktől megtisztított illesztési kulccsal kapcsoljuk a referencia-adatbázishoz. A kapcsolás bal oldali illesztés (`left join`), hogy minden résztvevői rekord megmaradjon. A repository a mintában előforduló 24 település koordinátáit tartalmazó referencia-kivonatot tárolja.
 
 ## 4. Összesítés
 A résztvevői rekordokat településenként csoportosítjuk, és megszámoljuk a rekordokat.
