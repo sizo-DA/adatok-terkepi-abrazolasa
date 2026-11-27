@@ -1,0 +1,8 @@
+Projekt-ellenőrzés
+Anonimizált bemeneti rekordok: 32
+Kinyerhető településnevek: 32
+Egyedi települések: 24
+Kinyert és külön mezőben tárolt település egyezése: 32/32
+Koordinátával rendelkező résztvevői rekordok: 32/32
+Koordinátával rendelkező települések: 24/24
+Összesített résztvevői rekordok: 32
