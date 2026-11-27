@@ -1,6 +1,6 @@
 # Adatszótár
 
-## Bemeneti állomány: `magyar_kor_nevezok_anonimizalt.xlsx`
+## Bemeneti állomány: `data/raw/magyar_kor_nevezok_anonimizalt.xlsx`
 
 | Mező | Jelentés |
 |---|---|
@@ -10,6 +10,16 @@
 | `Anonimizált utca` | Fiktív utcanév; nem valódi cím |
 | `Házszám (minta)` | Fiktív mintaházszám |
 | `Anonimizált lakcím` | A cím anonimizált, feldolgozási célú szöveges alakja |
+
+## Referencia-állomány: `data/reference/telepulesek_koordinatai.csv`
+
+A fájl a bemeneti mintában szereplő 24 egyedi település koordinátáit tartalmazza.
+
+| Mező | Jelentés |
+|---|---|
+| `Település` | Településnév, az összekapcsolás kulcsa |
+| `Latitude` | Települési referencia-szélesség |
+| `Longitude` | Települési referencia-hosszúság |
 
 ## Feldolgozott mezők
 
